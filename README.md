@@ -1,3 +1,7 @@
+**⚠️ Этот репозиторий заархивирован и больше не поддерживается.** Разработка продолжается в **[shaga-iptv-player](https://github.com/shamilganiev/shaga-iptv-player)**, общем репозитории для Roku, LG webOS и Android. Приложение для LG webOS находится в папке [lg/](https://github.com/shamilganiev/shaga-iptv-player/tree/main/lg).
+
+**This repository is archived.** Development continues in [shaga-iptv-player](https://github.com/shamilganiev/shaga-iptv-player) (see the lg/ folder).
+
 # ShaGa Player
 
 Универсальный плеер M3U-плейлистов. Сам каналов не содержит.
